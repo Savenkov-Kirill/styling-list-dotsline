@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    font-size: 1.5rem;
+    padding: 1rem;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding-left: 2em;
+    padding-bottom: 1em;
+    position: relative;
+}
+
+/* Точка */
+li:before {
+    content: "";
+    position: absolute;
+    left: 0.5em;
+    top: 0.5em;
+    width: 10px;
+    height: 10px;
+    background: #f09;
+    border-radius: 50%;
+}
+
+/* Линия */
+li:not(:last-child):after {
+    content: "";
+    position: absolute;
+    left: 0.5em;
+    top: 0.5em;
+    width: 2px;
+    height: 100%;
+    background: #f09;
+    transform: translateX(4px);
+}
